@@ -7,6 +7,5 @@
 
 [Go back home](https://github.com/marcgreig/MyTrash/wiki)
 
-For more markdown stuff |Lol
----|
+
 [Here is the cake](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)|he
