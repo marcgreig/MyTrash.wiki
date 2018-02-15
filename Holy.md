@@ -4,3 +4,5 @@
 
 [Our emblem](https://github.com/marcgreig/MyTrash/blob/master/Photo.jpg)
 ![alt text](https://github.com/marcgreig/MyTrash/blob/master/Photo.jpg)
+
+[Go back home](https://github.com/marcgreig/MyTrash/wiki)
